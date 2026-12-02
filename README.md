@@ -1,3 +1,3 @@
 # QHFO
 
-Note: Source code will be available from the 1st of December 2026.
+Note: Source code will be available from the 15th of December 2026.
